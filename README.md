@@ -2,6 +2,8 @@
 
 A Python CLI tool that solves the Caesar Calendar block puzzle for any given date.
 
+![Screenshot](screenshot.png)
+
 ## About the Puzzle
 
 The Caesar Calendar is a physical block puzzle where you place 10 uniquely shaped pieces on a board, leaving exactly three cells uncovered to display:
@@ -27,7 +29,7 @@ JUL AUG SEP OCT NOV DEC
 No dependencies required - uses only Python standard library.
 
 ```bash
-git clone https://github.com/yourusername/caesarcalsolver.git
+git clone https://github.com/TimelessP/caesarcalsolver.git
 cd caesarcalsolver
 chmod +x caesarcalsolver.py
 ```
