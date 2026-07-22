@@ -88,16 +88,16 @@ PIECE_LABELS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J']
 
 # ANSI color codes for terminal output
 COLORS = [
-    '\033[91m',  # Red - A
-    '\033[92m',  # Green - B
-    '\033[93m',  # Yellow - C
-    '\033[94m',  # Blue - D
-    '\033[95m',  # Magenta - E
-    '\033[96m',  # Cyan - F
-    '\033[97m',  # White - G
-    '\033[33m',  # Orange/Brown - H
-    '\033[35m',  # Purple - I
-    '\033[36m',  # Teal - J
+    '\033[41m',  # Red - A
+    '\033[42m',  # Green - B
+    '\033[43m',  # Yellow - C
+    '\033[44m',  # Blue - D
+    '\033[45m',  # Purple - E
+    '\033[46m',  # Cyan - F
+    '\033[100m',  # Gray - G
+    '\033[104m',  # Light Blue - H
+    '\033[105m',  # Light Magenta - I
+    '\033[107m',  # Bright White - J
 ]
 RESET = '\033[0m'
 BOLD = '\033[1m'
